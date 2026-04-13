@@ -1,0 +1,14 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+
+# Virtual environment
+venv/
+env/
+
+# Datasets and outputs (Keep clean repository)
+# Uncomment the below if you don't want to upload the simulated data to GitHub
+# data/
+# models/
+# outputs/
+# images/
